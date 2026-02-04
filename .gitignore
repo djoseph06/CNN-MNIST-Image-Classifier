@@ -1,0 +1,7 @@
+data/
+model_state.pt
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
